@@ -1,0 +1,15 @@
+
+ {
+    "users": {
+        "1": {
+            "id": 1,
+            "username": "John",
+            "age": 25
+        },
+        "2": {
+            "id": 2,
+            "username": "Alice",
+            "age": 22
+        }
+    }
+}

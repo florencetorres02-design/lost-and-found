@@ -1,0 +1,159 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.signup-page {
+  width: 100%;
+  min-height: 100vh;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  padding: 20px;
+  background: #ffffff;
+}
+
+/* CARD */
+
+.signup-card {
+  width: 100%;
+  max-width: 405px;
+  min-height: 590px;
+
+  padding: 34px 40px 45px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  background: #f8fafc;
+  border-radius: 16px;
+
+  box-shadow: 0 3px 5px rgba(0, 0, 0, 0.2);
+}
+
+/* TITLE */
+
+.signup-card h1 {
+  margin-bottom: 51px;
+
+  color: #188b12;
+  font-size: 34px;
+  font-weight: 800;
+  text-align: center;
+
+  white-space: nowrap;
+}
+
+/* FORM */
+
+.signup-card form {
+  width: 100%;
+
+  display: flex;
+  flex-direction: column;
+  gap: 26px;
+}
+
+/* INPUTS */
+
+.signup-card input {
+  width: 100%;
+  height: 53px;
+
+  padding: 0 10px;
+
+  border: 1px solid #cccccc;
+  border-radius: 6px;
+
+  background: #ffffff;
+  outline: none;
+
+  font-family: inherit;
+  font-size: 20px;
+}
+
+.signup-card input::placeholder {
+  color: #91a2bb;
+}
+
+.signup-card input:focus {
+  border-color: #20e600;
+}
+
+/* SPACING */
+
+.signup-card input:nth-child(3) {
+  margin-top: 24px;
+}
+
+.signup-card input:nth-child(4) {
+  margin-top: 16px;
+}
+
+/* BUTTON */
+
+.signup-card button {
+  width: 100%;
+  height: 44px;
+
+  margin-top: 18px;
+
+  border: none;
+  border-radius: 8px;
+
+  background: #20e600;
+  color: #ffffff;
+
+  font-size: 20px;
+  font-weight: 700;
+
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.signup-card button:hover {
+  background: #19c900;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 480px) {
+
+  .signup-card {
+    min-height: auto;
+    padding: 32px 24px 40px;
+  }
+
+  .signup-card h1 {
+    font-size: clamp(23px, 7vw, 30px);
+    margin-bottom: 40px;
+  }
+
+  .signup-card input {
+    height: 48px;
+    font-size: 17px;
+  }
+
+  .signup-card form {
+    gap: 22px;
+  }
+
+  .signup-card input:nth-child(3) {
+    margin-top: 15px;
+  }
+
+  .signup-card input:nth-child(4) {
+    margin-top: 10px;
+  }
+
+  .signup-card button {
+    height: 44px;
+    font-size: 18px;
+    margin-top: 10px;
+  }
+}
